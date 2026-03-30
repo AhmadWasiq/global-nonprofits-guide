@@ -1,0 +1,6 @@
+This is a sample text file for testing the RAG system.
+It contains multiple lines of text that should be processed correctly.
+The system should extract this text without any issues.
+
+This file is used to verify that TXT file processing works as expected.
+It includes various characters and formatting to test robustness.
